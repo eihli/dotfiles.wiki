@@ -1,5 +1,5 @@
 Welcome to the dotfiles wiki!
 
-[./emacs/emacs.md](How to install and configure Emacs)
+[How to install and configure emacs](./emacs/emacs.md)
 
 
