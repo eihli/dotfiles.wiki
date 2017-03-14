@@ -1,0 +1,1 @@
+[How to install and configure VIM](./dev-docs/vim-config)
